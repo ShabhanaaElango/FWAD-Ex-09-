@@ -35,7 +35,9 @@ Select the specific frame while generating code using the Anima plugin.
 
 CODE:
 
-OUTPUT:
+OUTPUT:<img width="1916" height="994" alt="Screenshot 2026-12-18 232130" src="https://github.com/user-attachments/assets/20815901-3776-4ac3-9a65-26f1e8e0e200" />
+<img width="1904" height="988" alt="Screenshot 2026-12-18 232143" src="https://github.com/user-attachments/assets/b368133b-d344-435d-9a55-0c2620294b03" />
+
 
 RESULT:
 
